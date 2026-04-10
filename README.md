@@ -5,8 +5,7 @@
 📚 Currently learning Web Dev & Firebase  
 
 ## 🔗 Connect with me
-- Email: yourmail@gmail.com
-- LinkedIn: your-link
+- Email: vikasbajpai205@gmail.com
 
 ## 🛠 Tech Stack
 - HTML, CSS, JavaScript
@@ -15,4 +14,4 @@
 
 ## 📌 Projects
 - Real-time Chat App
-- Your other project
+- Wheather prediction site
